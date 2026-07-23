@@ -1,0 +1,42 @@
+# =============================================================================
+# Sentiment Analysis of Bangladeshi English News Headlines
+# Human-Annotated Benchmark + Multi-View Fusion Framework
+# -----------------------------------------------------------------------------
+# Reproducible environment. Create with:
+#     python3 -m venv venv
+#     source venv/bin/activate      (Windows: venv\Scripts\activate)
+#     pip install -r requirements.txt
+#
+# A fully pinned snapshot of the resolved environment is written to
+# requirements-lock.txt after the first successful install (pip freeze).
+# =============================================================================
+
+# --- Core scientific stack ---
+numpy>=1.26,<2.2
+pandas>=2.1
+scipy>=1.11
+
+# --- Classical ML ---
+scikit-learn>=1.4
+imbalanced-learn>=0.12
+xgboost>=2.0
+catboost>=1.2
+
+# --- Transformer transfer-learning baseline (DistilBERT) + semantic embeddings ---
+torch>=2.2
+transformers>=4.40
+sentence-transformers>=2.7
+accelerate>=0.29
+
+# --- NLP utilities ---
+nltk>=3.8
+wordcloud>=1.9
+
+# --- Statistical significance testing ---
+statsmodels>=0.14
+scikit-posthocs>=0.9
+
+# --- Visualization & reporting ---
+matplotlib>=3.8
+seaborn>=0.13
+tabulate>=0.9
